@@ -1,0 +1,9 @@
+---
+- name: Test VMware desde AWX
+  hosts: localhost
+  gather_facts: no
+
+  tasks:
+    - name: Prueba básica
+      debug:
+        msg: "AWX está ejecutando playbooks correctamente"
